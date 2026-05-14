@@ -1,0 +1,28 @@
+#Mochila{
+    background-color: yellow;
+    display: flex;
+    font-style: normal;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+#Nome{
+    font-style: normal;
+    font-size: larger;
+}
+#A{
+    font-size: larger;
+    font-style: normal;
+}
+
+.botao{
+    font-size: larger;
+    background-color: greenyellow;
+}
+
+.item-card{
+    padding: 20px;
+    border-radius: 10px;
+    border-width: 20px;
+
+}
